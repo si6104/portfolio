@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "analyze": "npm run build && npx vite-bundle-visualizer"
+  },
+  "devDependencies": {
+    "vite-bundle-visualizer": "^1.0.0"
+  }
+}
