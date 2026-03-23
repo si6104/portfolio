@@ -175,7 +175,7 @@ const HoneycombGrid = () => {
 
       {/* Decorative connecting lines (optional visual) */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden -z-10">
-        <div className="absolute top-1/4 left-1/4 w-32 h-32 bg-blue-500/5 rounded-full blur-3xl" />
+        <div className="absolute top-1/4 left-1/4 w-32 h-32 bg-orange-500/5 rounded-full blur-3xl" />
         <div className="absolute top-1/2 right-1/4 w-40 h-40 bg-purple-500/5 rounded-full blur-3xl" />
         <div className="absolute bottom-1/4 left-1/2 w-36 h-36 bg-cyan-500/5 rounded-full blur-3xl" />
       </div>
@@ -184,3 +184,4 @@ const HoneycombGrid = () => {
 };
 
 export default HoneycombGrid;
+

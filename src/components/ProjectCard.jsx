@@ -34,13 +34,13 @@ function ProjectCard({ project, index }) {
     >
       {/* Glow effect on hover */}
       <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
-        <div className="absolute inset-0 bg-gradient-to-r from-blue-400/10 to-purple-400/10 rounded-2xl blur-xl" />
+        <div className="absolute inset-0 bg-gradient-to-r from-orange-400/10 to-amber-400/10 rounded-2xl blur-xl" />
       </div>
 
       {/* Featured Badge */}
       {featured && (
         <div className="absolute top-4 left-4 z-10">
-          <span className="px-3 py-1 text-xs font-semibold bg-gradient-to-r from-blue-500 to-purple-500 text-white rounded-full shadow-glow-sm">
+          <span className="px-3 py-1 text-xs font-semibold bg-gradient-to-r from-orange-500 to-amber-500 text-white rounded-full shadow-warm-sm">
             Featured
           </span>
         </div>
@@ -179,3 +179,4 @@ ProjectCard.propTypes = {
 };
 
 export default ProjectCard;
+

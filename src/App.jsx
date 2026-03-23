@@ -12,6 +12,7 @@ import SmoothScroll from './components/SmoothScroll';
 // Sections
 import Hero from './sections/Hero';
 import About from './sections/About';
+import CurrentlySection from './sections/CurrentlySection';
 import Projects from './sections/Projects';
 import Skills from './sections/Skills';
 import GitHub from './sections/GitHub';
@@ -71,12 +72,12 @@ function App() {
 function MainContent() {
   return (
     <SmoothScroll>
-      <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50 dark:from-gray-900 dark:via-purple-900/20 dark:to-blue-900/20 text-gray-900 dark:text-white transition-colors duration-300">
+      <div className="min-h-screen bg-gradient-to-br from-orange-50/50 via-amber-50/50 to-rose-50/50 dark:from-warm-gray-900 dark:via-orange-900/10 dark:to-amber-900/10 text-gray-900 dark:text-white transition-colors duration-300">
         {/* Floating glass orbs for decoration */}
         <div className="fixed inset-0 overflow-hidden pointer-events-none z-0">
-          <div className="absolute top-20 left-20 w-72 h-72 bg-blue-400/20 rounded-full blur-3xl animate-float-glass" />
-          <div className="absolute bottom-20 right-20 w-96 h-96 bg-purple-400/20 rounded-full blur-3xl animate-float-glass-delayed" />
-          <div className="absolute top-1/2 left-1/2 w-64 h-64 bg-pink-400/10 rounded-full blur-3xl animate-float-glass" />
+          <div className="absolute top-20 left-20 w-72 h-72 bg-orange-400/10 rounded-full blur-3xl animate-float-glass" />
+          <div className="absolute bottom-20 right-20 w-96 h-96 bg-amber-400/10 rounded-full blur-3xl animate-float-glass-delayed" />
+          <div className="absolute top-1/2 left-1/2 w-64 h-64 bg-rose-400/10 rounded-full blur-3xl animate-float-glass" />
         </div>
         
         <ScrollProgress />
@@ -84,6 +85,7 @@ function MainContent() {
         <main className="relative z-10">
           <Hero />
           <About />
+          <CurrentlySection />
           <Projects />
           <Skills />
           <GitHub />

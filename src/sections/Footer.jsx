@@ -70,7 +70,7 @@ function Footer() {
               }}
               className="inline-block"
             >
-              <span className="text-2xl font-bold bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent">&lt;ST /&gt;</span>
+              <span className="text-2xl font-bold bg-gradient-to-r from-orange-500 via-rose-400 to-amber-500 bg-clip-text text-transparent">&lt;ST /&gt;</span>
             </a>
             <p className="text-gray-700 dark:text-gray-300 text-sm">
               Full-Stack Developer passionate about building 
@@ -90,8 +90,8 @@ function Footer() {
                              bg-white/20 backdrop-blur-md
                              border border-white/30
                              text-gray-700 dark:text-gray-300
-                             hover:text-blue-600 dark:hover:text-blue-400
-                             hover:bg-white/30 hover:shadow-glow-sm
+                             hover:text-orange-600 dark:hover:text-orange-400
+                             hover:bg-white/30 hover:shadow-warm-sm
                              transition-all duration-300"
                   aria-label={social.label}
                 >
@@ -117,7 +117,7 @@ function Footer() {
                       e.preventDefault();
                       handleNavClick(link.href);
                     }}
-                    className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors text-sm"
+                    className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-orange-400 transition-colors text-sm"
                   >
                     {link.name}
                   </a>
@@ -138,7 +138,7 @@ function Footer() {
               <p>
                 <a
                   href="mailto:saitrivedi61@gmail.com"
-                  className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+                  className="hover:text-blue-600 dark:hover:text-orange-400 transition-colors"
                 >
                   saitrivedi61@gmail.com
                 </a>
@@ -154,7 +154,7 @@ function Footer() {
                          bg-white/20 backdrop-blur-md
                          border border-white/30
                          text-sm text-gray-700 dark:text-gray-300
-                         hover:text-blue-600 dark:hover:text-blue-400
+                         hover:text-blue-600 dark:hover:text-orange-400
                          hover:bg-white/30 transition-all duration-300"
             >
               <ArrowUp size={16} />
@@ -188,3 +188,4 @@ function Footer() {
 }
 
 export default Footer;
+

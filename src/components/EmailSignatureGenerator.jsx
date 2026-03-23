@@ -32,11 +32,11 @@ const SIGNATURE_CONFIG = {
 
 // Color scheme
 const COLORS = {
-  primary: '#1e3a8a', // Navy blue for name
-  secondary: '#6b7280', // Gray for details
-  link: '#3b82f6', // Blue for links
+  primary: '#ea580c', // Orange for name
+  secondary: '#78716c', // Warm gray for details
+  link: '#f97316', // Orange for links
   divider: '#e5e7eb', // Light gray divider
-  iconBg: '#eff6ff', // Light blue background for icons
+  iconBg: '#fff7ed', // Light orange background for icons
 };
 
 // Generate the HTML signature
@@ -335,10 +335,10 @@ function EmailSignatureGenerator() {
 
       {/* Header */}
       <div className="text-center mb-8">
-        <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-2">
+        <h2 className="text-3xl font-bold text-stone-900 dark:text-white mb-2">
           Email Signature Generator
         </h2>
-        <p className="text-gray-600 dark:text-gray-400">
+        <p className="text-stone-600 dark:text-stone-400">
           Professional email signature ready for Gmail, Outlook, and Apple Mail
         </p>
       </div>
@@ -346,14 +346,14 @@ function EmailSignatureGenerator() {
       <div className="grid lg:grid-cols-2 gap-8">
         {/* Signature Preview */}
         <div className="space-y-4">
-          <h3 className="text-lg font-semibold text-gray-900 dark:text-white flex items-center gap-2">
+          <h3 className="text-lg font-semibold text-stone-900 dark:text-white flex items-center gap-2">
             <Mail size={20} />
             Signature Preview
           </h3>
           
           <div
             ref={signatureRef}
-            className="bg-white p-6 rounded-xl shadow-lg border border-gray-200"
+            className="bg-white p-6 rounded-xl shadow-lg border border-stone-200"
             style={{ maxWidth: '500px' }}
           >
             {/* Live Preview - mirrors the HTML structure */}
@@ -426,7 +426,7 @@ function EmailSignatureGenerator() {
                         <tr>
                           <td style={{ paddingBottom: '6px' }}>
                             <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                              <span style={{ width: '20px', color: '#0077b5', fontWeight: 'bold' }}>in</span>
+                              <span style={{ width: '20px', color: COLORS.link, fontWeight: 'bold' }}>in</span>
                               <a href={SIGNATURE_CONFIG.linkedin} style={{ color: COLORS.link, textDecoration: 'none', fontSize: '13px' }}>
                                 linkedin.com/in/{SIGNATURE_CONFIG.linkedinUsername}
                               </a>
@@ -461,7 +461,7 @@ function EmailSignatureGenerator() {
               className={`flex items-center gap-2 px-4 py-2.5 rounded-lg font-medium transition-all ${
                 copyState.html
                   ? 'bg-green-500 text-white'
-                  : 'bg-primary-500 hover:bg-primary-600 text-white'
+                  : 'bg-orange-500 hover:bg-orange-600 text-white'
               }`}
             >
               {copyState.html ? <Check size={18} /> : <Copy size={18} />}
@@ -475,7 +475,7 @@ function EmailSignatureGenerator() {
               className={`flex items-center gap-2 px-4 py-2.5 rounded-lg font-medium transition-all ${
                 downloadState
                   ? 'bg-green-500 text-white'
-                  : 'bg-gray-700 hover:bg-gray-800 text-white'
+                  : 'bg-stone-700 hover:bg-stone-800 text-white'
               }`}
             >
               {downloadState ? <Check size={18} /> : <Download size={18} />}
@@ -489,7 +489,7 @@ function EmailSignatureGenerator() {
               className={`flex items-center gap-2 px-4 py-2.5 rounded-lg font-medium transition-all ${
                 copyState.text
                   ? 'bg-green-500 text-white'
-                  : 'border-2 border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800'
+                  : 'border-2 border-stone-300 dark:border-stone-600 text-stone-700 dark:text-stone-300 hover:bg-stone-100 dark:hover:bg-stone-800'
               }`}
             >
               {copyState.text ? <Check size={18} /> : <FileText size={18} />}
@@ -500,7 +500,7 @@ function EmailSignatureGenerator() {
 
         {/* Instructions Section */}
         <div className="space-y-4">
-          <h3 className="text-lg font-semibold text-gray-900 dark:text-white flex items-center gap-2">
+          <h3 className="text-lg font-semibold text-stone-900 dark:text-white flex items-center gap-2">
             <Globe size={20} />
             Setup Instructions
           </h3>
@@ -509,22 +509,22 @@ function EmailSignatureGenerator() {
             {EMAIL_INSTRUCTIONS.map((instruction) => (
               <div
                 key={instruction.id}
-                className="border border-gray-200 dark:border-gray-700 rounded-lg overflow-hidden"
+                className="border border-stone-200 dark:border-stone-700 rounded-lg overflow-hidden"
               >
                 <button
                   onClick={() => toggleInstruction(instruction.id)}
-                  className="w-full flex items-center justify-between p-4 bg-gray-50 dark:bg-gray-800 hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors"
+                  className="w-full flex items-center justify-between p-4 bg-stone-50 dark:bg-stone-800 hover:bg-stone-100 dark:hover:bg-stone-700 transition-colors"
                 >
                   <div className="flex items-center gap-3">
                     <span className="text-2xl">{instruction.icon}</span>
-                    <span className="font-medium text-gray-900 dark:text-white">
+                    <span className="font-medium text-stone-900 dark:text-white">
                       {instruction.name}
                     </span>
                   </div>
                   {expandedInstruction === instruction.id ? (
-                    <ChevronUp size={20} className="text-gray-500" />
+                    <ChevronUp size={20} className="text-stone-500" />
                   ) : (
-                    <ChevronDown size={20} className="text-gray-500" />
+                    <ChevronDown size={20} className="text-stone-500" />
                   )}
                 </button>
 
@@ -537,14 +537,14 @@ function EmailSignatureGenerator() {
                       transition={{ duration: 0.2 }}
                       className="overflow-hidden"
                     >
-                      <div className="p-4 bg-white dark:bg-gray-900">
+                      <div className="p-4 bg-white dark:bg-stone-900">
                         <ol className="space-y-2">
                           {instruction.steps.map((step, index) => (
                             <li
                               key={index}
-                              className="flex gap-3 text-sm text-gray-600 dark:text-gray-400"
+                              className="flex gap-3 text-sm text-stone-600 dark:text-stone-400"
                             >
-                              <span className="flex-shrink-0 w-6 h-6 rounded-full bg-primary-100 dark:bg-primary-900 text-primary-600 dark:text-primary-400 flex items-center justify-center text-xs font-medium">
+                              <span className="flex-shrink-0 w-6 h-6 rounded-full bg-orange-100 dark:bg-orange-900 text-orange-600 dark:text-orange-400 flex items-center justify-center text-xs font-medium">
                                 {index + 1}
                               </span>
                               <span>{step}</span>
@@ -560,11 +560,11 @@ function EmailSignatureGenerator() {
           </div>
 
           {/* Tips */}
-          <div className="mt-6 p-4 bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 rounded-lg">
-            <h4 className="font-medium text-blue-800 dark:text-blue-200 mb-2">
+          <div className="mt-6 p-4 bg-orange-50 dark:bg-orange-900/20 border border-orange-200 dark:border-orange-800 rounded-lg">
+            <h4 className="font-medium text-orange-900 dark:text-orange-100 mb-2">
               💡 Pro Tips
             </h4>
-            <ul className="text-sm text-blue-700 dark:text-blue-300 space-y-1">
+            <ul className="text-sm text-stone-700 dark:text-orange-200 space-y-1">
               <li>• Test your signature by sending an email to yourself first</li>
               <li>• Some email clients may require you to paste the HTML directly</li>
               <li>• For Gmail, you may need to compose a new email and paste the signature there</li>
@@ -577,14 +577,14 @@ function EmailSignatureGenerator() {
       {/* HTML Code Preview (Collapsible) */}
       <div className="mt-8">
         <details className="group">
-          <summary className="cursor-pointer p-4 bg-gray-100 dark:bg-gray-800 rounded-lg flex items-center justify-between hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
-            <span className="font-medium text-gray-900 dark:text-white">
+          <summary className="cursor-pointer p-4 bg-stone-100 dark:bg-stone-800 rounded-lg flex items-center justify-between hover:bg-stone-200 dark:hover:bg-stone-700 transition-colors">
+            <span className="font-medium text-stone-900 dark:text-white">
               View Raw HTML Code
             </span>
-            <ChevronDown size={20} className="text-gray-500 group-open:rotate-180 transition-transform" />
+            <ChevronDown size={20} className="text-stone-500 group-open:rotate-180 transition-transform" />
           </summary>
-          <div className="mt-2 p-4 bg-gray-900 rounded-lg overflow-x-auto">
-            <pre className="text-sm text-gray-300 whitespace-pre-wrap break-all">
+          <div className="mt-2 p-4 bg-stone-900 rounded-lg overflow-x-auto">
+            <pre className="text-sm text-stone-300 whitespace-pre-wrap break-all">
               <code>{signatureHTML}</code>
             </pre>
           </div>
@@ -595,3 +595,4 @@ function EmailSignatureGenerator() {
 }
 
 export default EmailSignatureGenerator;
+

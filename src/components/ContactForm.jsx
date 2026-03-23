@@ -1,6 +1,6 @@
 import { useState, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Send, CheckCircle, AlertCircle, RefreshCw } from 'lucide-react';
+import { Send, CheckCircle, AlertCircle, RefreshCw, Loader2 } from 'lucide-react';
 import PropTypes from 'prop-types';
 import toast from 'react-hot-toast';
 import LoadingButton from './LoadingButton';
@@ -233,7 +233,7 @@ function ContactForm() {
         label="Name"
         name="name"
         type="text"
-        placeholder="John Doe"
+        placeholder="Alex Chen"
         value={formData.name}
         onChange={handleChange}
         onBlur={handleBlur}
@@ -249,7 +249,7 @@ function ContactForm() {
         label="Email"
         name="email"
         type="email"
-        placeholder="john@example.com"
+        placeholder="alex@example.com"
         value={formData.email}
         onChange={handleChange}
         onBlur={handleBlur}
@@ -391,10 +391,10 @@ function ContactForm() {
           whileTap={{ scale: status === 'loading' || status === 'success' ? 1 : 0.98 }}
           className={`flex-1 flex items-center justify-center gap-2 px-6 py-4 rounded-xl font-medium text-white transition-all duration-300 ${
             status === 'loading'
-              ? 'bg-blue-400/80 backdrop-blur-md cursor-wait'
+              ? 'bg-orange-400/80 backdrop-blur-md cursor-wait'
               : status === 'success'
               ? 'bg-green-500/80 backdrop-blur-md cursor-default'
-              : 'bg-gradient-to-r from-blue-500 to-purple-500 shadow-glow-md hover:shadow-glow-lg'
+              : 'bg-gradient-to-r from-orange-500 to-amber-500 shadow-warm-md hover:shadow-warm-lg'
           }`}
           aria-busy={status === 'loading'}
         >
@@ -573,3 +573,4 @@ FormField.propTypes = {
 };
 
 export default ContactForm;
+

@@ -7,7 +7,7 @@ const HexagonSkill = ({
   name, 
   proficiency = 80, 
   size = 'medium',
-  color = 'blue',
+  color = 'orange',
   description 
 }) => {
   const [isHovered, setIsHovered] = useState(false);
@@ -47,18 +47,18 @@ const HexagonSkill = ({
 
   // Color gradient based on proficiency level
   const getProficiencyGradient = (prof) => {
-    if (prof >= 85) return 'from-emerald-400 to-green-600';
-    if (prof >= 70) return 'from-blue-400 to-cyan-600';
-    if (prof >= 55) return 'from-purple-400 to-violet-600';
-    return 'from-orange-400 to-amber-600';
+    if (prof >= 85) return 'from-orange-500 to-amber-500';
+    if (prof >= 70) return 'from-amber-500 to-yellow-500';
+    if (prof >= 55) return 'from-rose-400 to-orange-400';
+    return 'from-stone-400 to-warm-gray-500';
   };
 
   // Level label based on proficiency
   const getLevel = (prof) => {
-    if (prof >= 85) return { label: 'Expert', color: 'from-emerald-500 to-green-500' };
-    if (prof >= 70) return { label: 'Advanced', color: 'from-blue-500 to-cyan-500' };
-    if (prof >= 55) return { label: 'Skilled', color: 'from-purple-500 to-violet-500' };
-    return { label: 'Learning', color: 'from-orange-500 to-amber-500' };
+    if (prof >= 85) return { label: 'Expert', color: 'from-orange-500 to-amber-500' };
+    if (prof >= 70) return { label: 'Advanced', color: 'from-amber-500 to-yellow-500' };
+    if (prof >= 55) return { label: 'Skilled', color: 'from-rose-500 to-orange-500' };
+    return { label: 'Learning', color: 'from-stone-500 to-warm-gray-500' };
   };
 
   const level = getLevel(proficiency);
@@ -66,16 +66,16 @@ const HexagonSkill = ({
 
   // Gradient colors for SVG
   const gradientColors = {
-    blue: ['#3b82f6', '#06b6d4'],
-    purple: ['#8b5cf6', '#a855f7'],
-    pink: ['#ec4899', '#f472b6'],
-    green: ['#22c55e', '#10b981'],
+    blue: ['#f97316', '#fb923c'], // Mapped to Orange
+    purple: ['#fbbf24', '#f59e0b'], // Mapped to Amber
+    pink: ['#f43f5e', '#fb7185'], // Rose
+    green: ['#84cc16', '#a3e635'], // Lime/Green
     orange: ['#f97316', '#fb923c'],
-    cyan: ['#06b6d4', '#22d3ee'],
+    cyan: ['#f43f5e', '#fb7185'], // Mapped to Rose
     red: ['#ef4444', '#f87171'],
   };
 
-  const [startColor, endColor] = gradientColors[color] || gradientColors.blue;
+  const [startColor, endColor] = gradientColors[color] || gradientColors.orange;
 
   return (
     <motion.div

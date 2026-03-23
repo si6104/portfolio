@@ -11,9 +11,9 @@ const stats = [
 ];
 
 const interests = [
-  { icon: Cloud, label: 'Cloud Architecture', color: 'text-blue-500' },
-  { icon: Brain, label: 'Machine Learning', color: 'text-purple-500' },
-  { icon: Code2, label: 'Backend Systems', color: 'text-green-500' },
+  { icon: Cloud, label: 'Cloud Architecture', color: 'text-orange-500' },
+  { icon: Brain, label: 'Machine Learning', color: 'text-amber-500' },
+  { icon: Code2, label: 'Backend Systems', color: 'text-moss-500' },
 ];
 
 function About() {
@@ -161,3 +161,4 @@ function About() {
 }
 
 export default About;
+

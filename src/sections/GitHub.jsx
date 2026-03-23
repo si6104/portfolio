@@ -193,11 +193,11 @@ function StatItem({ label, value }) {
 function RepoCard({ repo, index }) {
   const languageColors = {
     JavaScript: 'bg-yellow-400',
-    TypeScript: 'bg-blue-500',
+    TypeScript: 'bg-orange-500',
     Python: 'bg-green-500',
     Java: 'bg-red-500',
     HTML: 'bg-orange-500',
-    CSS: 'bg-purple-500',
+    CSS: 'bg-amber-500',
     'C#': 'bg-green-600',
   };
 
@@ -248,3 +248,4 @@ function RepoCard({ repo, index }) {
 }
 
 export default GitHub;
+

@@ -1,140 +1,159 @@
-/** @type {import('tailwindcss').Config} */
 export default {
-  content: [
-    "./index.html",
-    "./src/**/*.{js,ts,jsx,tsx}",
-  ],
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   darkMode: 'class',
   theme: {
     extend: {
       colors: {
+        // Warm Earth Tones
+        sand: {
+          50: '#fdfaf6',
+          100: '#f9f1e7',
+          200: '#f3e4d0',
+          300: '#e8d2b3',
+          400: '#d9ba8f',
+          500: '#c9a76d',
+          600: '#b38d53',
+          700: '#956f3f',
+          800: '#7a5a35',
+          900: '#65492d',
+        },
+        // Warm Orange (Sunrise)
+        sunset: {
+          50: '#fff7ed',
+          100: '#ffedd5',
+          200: '#fed7aa',
+          300: '#fdba74',
+          400: '#fb923c',
+          500: '#f97316',
+          600: '#ea580c',
+          700: '#c2410c',
+          800: '#9a3412',
+          900: '#7c2d12',
+        },
+        // Coral/Peach
+        coral: {
+          50: '#fff1f2',
+          100: '#ffe4e6',
+          200: '#fecdd3',
+          300: '#fda4af',
+          400: '#fb7185',
+          500: '#f43f5e',
+          600: '#e11d48',
+          700: '#be123c',
+          800: '#9f1239',
+          900: '#881337',
+        },
+        // Natural Green
+        moss: {
+          50: '#f0fdf4',
+          100: '#dcfce7',
+          200: '#bbf7d0',
+          300: '#86efac',
+          400: '#4ade80',
+          500: '#22c55e',
+          600: '#16a34a',
+          700: '#15803d',
+          800: '#166534',
+          900: '#14532d',
+        },
+        // Warm Dark (Not pure black)
+        ink: {
+          50: '#fafaf9',
+          100: '#f5f5f4',
+          200: '#e7e5e4',
+          300: '#d6d3d1',
+          400: '#a8a29e',
+          500: '#78716c',
+          600: '#57534e',
+          700: '#44403c',
+          800: '#292524',
+          900: '#1c1917',
+        },
+        // Primary (Sunset alias)
         primary: {
-          50: '#eff6ff',
-          100: '#dbeafe',
-          200: '#bfdbfe',
-          300: '#93c5fd',
-          400: '#60a5fa',
-          500: '#3b82f6',
-          600: '#2563eb',
-          700: '#1d4ed8',
-          800: '#1e40af',
-          900: '#1e3a8a',
+          50: '#fff7ed',
+          100: '#ffedd5',
+          200: '#fed7aa',
+          300: '#fdba74',
+          400: '#fb923c',
+          500: '#f97316',
+          600: '#ea580c',
+          700: '#c2410c',
+          800: '#9a3412',
+          900: '#7c2d12',
         },
+        // Secondary (Coral alias)
         secondary: {
-          50: '#f5f3ff',
-          100: '#ede9fe',
-          200: '#ddd6fe',
-          300: '#c4b5fd',
-          400: '#a78bfa',
-          500: '#8b5cf6',
-          600: '#7c3aed',
-          700: '#6d28d9',
-          800: '#5b21b6',
-          900: '#4c1d95',
+          50: '#fff1f2',
+          100: '#ffe4e6',
+          200: '#fecdd3',
+          300: '#fda4af',
+          400: '#fb7185',
+          500: '#f43f5e',
+          600: '#e11d48',
+          700: '#be123c',
+          800: '#9f1239',
+          900: '#881337',
         },
+        // Accent (Moss alias)
         accent: {
-          50: '#ecfdf5',
-          100: '#d1fae5',
-          200: '#a7f3d0',
-          300: '#6ee7b7',
-          400: '#34d399',
-          500: '#10b981',
-          600: '#059669',
-          700: '#047857',
-          800: '#065f46',
-          900: '#064e3b',
+          50: '#f0fdf4',
+          100: '#dcfce7',
+          200: '#bbf7d0',
+          300: '#86efac',
+          400: '#4ade80',
+          500: '#22c55e',
+          600: '#16a34a',
+          700: '#15803d',
+          800: '#166534',
+          900: '#14532d',
         },
+        // Dark Mode Colors (Inverted Ink)
         dark: {
-          100: '#1e293b',
-          200: '#0f172a',
-          300: '#020617',
+          100: '#1c1917', // ink-900
+          200: '#292524', // ink-800
+          300: '#44403c', // ink-700
+          400: '#57534e', // ink-600
+          500: '#78716c', // ink-500
+          600: '#a8a29e', // ink-400
+          700: '#d6d3d1', // ink-300
+          800: '#e7e5e4', // ink-200
+          900: '#f5f5f4', // ink-100
         },
-        glass: {
-          light: 'rgba(255, 255, 255, 0.1)',
-          dark: 'rgba(17, 25, 40, 0.75)',
-        },
-      },
-      backdropBlur: {
-        xs: '2px',
-      },
-      boxShadow: {
-        'glass': '0 8px 32px 0 rgba(31, 38, 135, 0.37)',
-        'glass-hover': '0 8px 32px 0 rgba(31, 38, 135, 0.5)',
-        'glow-sm': '0 0 20px rgba(99, 102, 241, 0.15)',
-        'glow-md': '0 0 40px rgba(99, 102, 241, 0.2)',
-        'glow-lg': '0 0 60px rgba(99, 102, 241, 0.25)',
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
-        mono: ['Fira Code', 'Monaco', 'Consolas', 'monospace'],
+        display: ['Space Grotesk', 'sans-serif'],
+        body: ['Inter', 'system-ui', 'sans-serif'],
+        mono: ['JetBrains Mono', 'monospace'],
+      },
+      boxShadow: {
+        'warm-sm': '0 2px 8px rgba(251, 146, 60, 0.1)',
+        'warm-md': '0 4px 16px rgba(251, 146, 60, 0.15)',
+        'warm-lg': '0 8px 32px rgba(251, 146, 60, 0.2)',
+        'warm-xl': '0 16px 48px rgba(251, 146, 60, 0.25)',
+        'glass': '0 8px 32px rgba(0, 0, 0, 0.08)',
+        'glass-hover': '0 16px 48px rgba(0, 0, 0, 0.12)',
+        'glow': '0 0 30px rgba(251, 146, 60, 0.3)',
+      },
+      backgroundImage: {
+        'gradient-warm': 'linear-gradient(135deg, #fff7ed 0%, #fed7aa 50%, #fecdd3 100%)',
+        'gradient-warm-dark': 'linear-gradient(135deg, #1c1917 0%, #292524 50%, #44403c 100%)',
+        'gradient-sunset': 'linear-gradient(135deg, #f97316 0%, #fb923c 50%, #fbbf24 100%)',
+        'gradient-coral': 'linear-gradient(135deg, #fb7185 0%, #f97316 50%, #fbbf24 100%)',
       },
       animation: {
-        'bounce-slow': 'bounce 2s infinite',
-        'pulse-slow': 'pulse 3s infinite',
-        'spin-slow': 'spin 3s linear infinite',
-        'gradient': 'gradient 8s ease infinite',
-        'float': 'float 6s ease-in-out infinite',
-        'typing': 'typing 3.5s steps(40, end), blink-caret .75s step-end infinite',
-        'fade-in': 'fadeIn 0.5s ease-in-out',
-        'fade-in-up': 'fadeInUp 0.6s ease-out',
-        'fade-in-down': 'fadeInDown 0.6s ease-out',
-        'slide-in-left': 'slideInLeft 0.6s ease-out',
-        'slide-in-right': 'slideInRight 0.6s ease-out',
-        'scale-up': 'scaleUp 0.3s ease-out',
-        'shimmer': 'shimmer 2s linear infinite',
+        'float-slow': 'float-slow 8s ease-in-out infinite',
+        'wiggle': 'wiggle 1s ease-in-out infinite',
       },
       keyframes: {
-        gradient: {
-          '0%, 100%': { backgroundPosition: '0% 50%' },
-          '50%': { backgroundPosition: '100% 50%' },
-        },
-        float: {
+        'float-slow': {
           '0%, 100%': { transform: 'translateY(0)' },
           '50%': { transform: 'translateY(-20px)' },
         },
-        typing: {
-          'from': { width: '0' },
-          'to': { width: '100%' },
+        'wiggle': {
+          '0%, 100%': { transform: 'rotate(-3deg)' },
+          '50%': { transform: 'rotate(3deg)' },
         },
-        'blink-caret': {
-          'from, to': { borderColor: 'transparent' },
-          '50%': { borderColor: 'currentColor' },
-        },
-        fadeIn: {
-          'from': { opacity: '0' },
-          'to': { opacity: '1' },
-        },
-        fadeInUp: {
-          'from': { opacity: '0', transform: 'translateY(30px)' },
-          'to': { opacity: '1', transform: 'translateY(0)' },
-        },
-        fadeInDown: {
-          'from': { opacity: '0', transform: 'translateY(-30px)' },
-          'to': { opacity: '1', transform: 'translateY(0)' },
-        },
-        slideInLeft: {
-          'from': { opacity: '0', transform: 'translateX(-50px)' },
-          'to': { opacity: '1', transform: 'translateX(0)' },
-        },
-        slideInRight: {
-          'from': { opacity: '0', transform: 'translateX(50px)' },
-          'to': { opacity: '1', transform: 'translateX(0)' },
-        },
-        scaleUp: {
-          'from': { opacity: '0', transform: 'scale(0.9)' },
-          'to': { opacity: '1', transform: 'scale(1)' },
-        },
-        shimmer: {
-          '0%': { backgroundPosition: '-200% 0' },
-          '100%': { backgroundPosition: '200% 0' },
-        },
-      },
-      backgroundSize: {
-        '200%': '200% 200%',
-        '400%': '400% 400%',
-      },
-      transitionDuration: {
-        '400': '400ms',
       },
     },
   },

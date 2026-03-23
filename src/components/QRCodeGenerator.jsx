@@ -241,8 +241,8 @@ function QRCodeGenerator() {
               font-family: Arial, sans-serif;
             }
             img { max-width: 400px; }
-            h2 { margin-bottom: 10px; color: #1e3a8a; }
-            p { color: #6b7280; margin: 5px 0; }
+            h2 { margin-bottom: 10px; color: #ea580c; }
+            p { color: #78716c; margin: 5px 0; }
             @media print {
               body { padding: 0; }
             }
@@ -294,10 +294,10 @@ function QRCodeGenerator() {
 
       {/* Header */}
       <div className="text-center mb-8">
-        <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-2">
+        <h2 className="text-3xl font-bold text-stone-900 dark:text-white mb-2">
           QR Code Generator
         </h2>
-        <p className="text-gray-600 dark:text-gray-400">
+        <p className="text-stone-600 dark:text-stone-400">
           Create professional QR codes for business cards, resumes, and networking
         </p>
       </div>
@@ -307,8 +307,8 @@ function QRCodeGenerator() {
         {/* Left Panel - Controls */}
         <div className="space-y-5">
           {/* QR Type Selector */}
-          <div className="bg-white dark:bg-gray-800 rounded-xl p-5 shadow-lg border border-gray-200 dark:border-gray-700">
-            <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-4 flex items-center gap-2">
+          <div className="bg-white dark:bg-stone-800 rounded-xl p-5 shadow-lg border border-stone-200 dark:border-stone-700">
+            <h3 className="text-lg font-semibold text-stone-900 dark:text-white mb-4 flex items-center gap-2">
               <ExternalLink size={20} />
               QR Code Type
             </h3>
@@ -320,12 +320,12 @@ function QRCodeGenerator() {
                   onClick={() => setQrType(type.id)}
                   className={`p-3 rounded-lg border-2 transition-all text-left ${
                     qrType === type.id
-                      ? 'border-primary-500 bg-primary-50 dark:bg-primary-900/20'
-                      : 'border-gray-200 dark:border-gray-600 hover:border-primary-300'
+                      ? 'border-orange-500 bg-orange-50 dark:bg-orange-900/20'
+                      : 'border-stone-200 dark:border-stone-600 hover:border-orange-300'
                   }`}
                 >
                   <span className="text-2xl">{type.icon}</span>
-                  <p className="font-medium text-sm text-gray-900 dark:text-white mt-1">
+                  <p className="font-medium text-sm text-stone-900 dark:text-white mt-1">
                     {type.label}
                   </p>
                 </button>
@@ -335,7 +335,7 @@ function QRCodeGenerator() {
             {/* Custom URL Input */}
             {qrType === 'custom' && (
               <div className="mt-4">
-                <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+                <label className="block text-sm font-medium text-stone-700 dark:text-stone-300 mb-2">
                   Enter URL
                 </label>
                 <input
@@ -358,19 +358,19 @@ function QRCodeGenerator() {
             )}
 
             {/* Type Description */}
-            <div className="mt-4 p-3 bg-gray-50 dark:bg-gray-700/50 rounded-lg">
-              <p className="text-sm text-gray-600 dark:text-gray-300">
+            <div className="mt-4 p-3 bg-stone-50 dark:bg-stone-700/50 rounded-lg">
+              <p className="text-sm text-stone-600 dark:text-stone-300">
                 <strong>{currentQRType.description}</strong>
               </p>
-              <p className="text-xs text-gray-500 dark:text-gray-400 mt-1">
+              <p className="text-xs text-stone-500 dark:text-stone-400 mt-1">
                 💡 {currentQRType.useCase}
               </p>
             </div>
           </div>
 
           {/* Size Selector */}
-          <div className="bg-white dark:bg-gray-800 rounded-xl p-5 shadow-lg border border-gray-200 dark:border-gray-700">
-            <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-4 flex items-center gap-2">
+          <div className="bg-white dark:bg-stone-800 rounded-xl p-5 shadow-lg border border-stone-200 dark:border-stone-700">
+            <h3 className="text-lg font-semibold text-stone-900 dark:text-white mb-4 flex items-center gap-2">
               <Maximize2 size={20} />
               Size
             </h3>
@@ -382,14 +382,14 @@ function QRCodeGenerator() {
                   onClick={() => setSize(preset.value)}
                   className={`p-3 rounded-lg border-2 transition-all text-left ${
                     size === preset.value
-                      ? 'border-primary-500 bg-primary-50 dark:bg-primary-900/20'
-                      : 'border-gray-200 dark:border-gray-600 hover:border-primary-300'
+                      ? 'border-orange-500 bg-orange-50 dark:bg-orange-900/20'
+                      : 'border-stone-200 dark:border-stone-600 hover:border-orange-300'
                   }`}
                 >
-                  <p className="font-medium text-sm text-gray-900 dark:text-white">
+                  <p className="font-medium text-sm text-stone-900 dark:text-white">
                     {preset.label}
                   </p>
-                  <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
+                  <p className="text-xs text-stone-500 dark:text-stone-400 mt-0.5">
                     {preset.description}
                   </p>
                 </button>
@@ -398,18 +398,18 @@ function QRCodeGenerator() {
           </div>
 
           {/* Margin Slider */}
-          <div className="bg-white dark:bg-gray-800 rounded-xl p-5 shadow-lg border border-gray-200 dark:border-gray-700">
-            <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-4 flex items-center gap-2">
+          <div className="bg-white dark:bg-stone-800 rounded-xl p-5 shadow-lg border border-stone-200 dark:border-stone-700">
+            <h3 className="text-lg font-semibold text-stone-900 dark:text-white mb-4 flex items-center gap-2">
               <Sliders size={20} />
               Margin
             </h3>
             
             <div>
               <div className="flex items-center justify-between mb-2">
-                <label className="text-sm font-medium text-gray-700 dark:text-gray-300">
+                <label className="text-sm font-medium text-stone-700 dark:text-stone-300">
                   Quiet Zone
                 </label>
-                <span className="text-sm text-gray-500 dark:text-gray-400">
+                <span className="text-sm text-stone-500 dark:text-stone-400">
                   {margin} modules
                 </span>
               </div>
@@ -419,9 +419,9 @@ function QRCodeGenerator() {
                 max="10"
                 value={margin}
                 onChange={(e) => setMargin(parseInt(e.target.value))}
-                className="w-full accent-primary-500"
+                className="w-full accent-orange-500"
               />
-              <p className="text-xs text-gray-500 dark:text-gray-400 mt-2">
+              <p className="text-xs text-stone-500 dark:text-stone-400 mt-2">
                 Empty space around QR code. Recommended: 2-4
               </p>
             </div>
@@ -431,15 +431,15 @@ function QRCodeGenerator() {
         {/* Right Panel - Preview & Downloads */}
         <div className="space-y-5">
           {/* QR Code Preview */}
-          <div className="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg border border-gray-200 dark:border-gray-700">
-            <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-4 flex items-center gap-2">
+          <div className="bg-white dark:bg-stone-800 rounded-xl p-6 shadow-lg border border-stone-200 dark:border-stone-700">
+            <h3 className="text-lg font-semibold text-stone-900 dark:text-white mb-4 flex items-center gap-2">
               <Smartphone size={20} />
               Live Preview
             </h3>
 
             {/* QR Code Display */}
             <div
-              className="flex flex-col items-center justify-center p-6 bg-gray-50 dark:bg-gray-900 rounded-lg"
+              className="flex flex-col items-center justify-center p-6 bg-stone-50 dark:bg-stone-900 rounded-lg"
               style={{ minHeight: '280px' }}
             >
               {qrData ? (
@@ -478,22 +478,22 @@ function QRCodeGenerator() {
             {/* QR Code Info */}
             <div className="mt-4 space-y-2">
               <div className="flex items-center justify-between text-sm">
-                <span className="text-gray-500 dark:text-gray-400">Type:</span>
-                <span className="font-medium text-gray-900 dark:text-white">
+                <span className="text-stone-500 dark:text-stone-400">Type:</span>
+                <span className="font-medium text-stone-900 dark:text-white">
                   {currentQRType.icon} {currentQRType.label}
                 </span>
               </div>
               <div className="flex items-center justify-between text-sm">
-                <span className="text-gray-500 dark:text-gray-400">Size:</span>
-                <span className="font-medium text-gray-900 dark:text-white">
+                <span className="text-stone-500 dark:text-stone-400">Size:</span>
+                <span className="font-medium text-stone-900 dark:text-white">
                   {actualSize} × {actualSize}px
                 </span>
               </div>
             </div>
 
             {/* Scan Test Prompt */}
-            <div className="mt-4 p-3 bg-blue-50 dark:bg-blue-900/20 rounded-lg text-center">
-              <p className="text-sm text-blue-700 dark:text-blue-300">
+            <div className="mt-4 p-3 bg-orange-50 dark:bg-orange-900/20 rounded-lg text-center">
+              <p className="text-sm text-stone-700 dark:text-orange-200">
                 📱 Scan with your phone camera to test
               </p>
             </div>
@@ -508,7 +508,7 @@ function QRCodeGenerator() {
                 className={`flex items-center justify-center gap-2 px-4 py-3 rounded-lg font-medium transition-all ${
                   downloadState.png
                     ? 'bg-green-500 text-white'
-                    : 'bg-primary-500 hover:bg-primary-600 text-white disabled:bg-gray-300 disabled:cursor-not-allowed'
+                    : 'bg-orange-500 hover:bg-orange-600 text-white disabled:bg-stone-300 disabled:cursor-not-allowed'
                 }`}
               >
                 {downloadState.png ? <Check size={18} /> : <Download size={18} />}
@@ -523,7 +523,7 @@ function QRCodeGenerator() {
                 className={`flex items-center justify-center gap-2 px-4 py-3 rounded-lg font-medium transition-all ${
                   downloadState.svg
                     ? 'bg-green-500 text-white'
-                    : 'bg-gray-700 hover:bg-gray-800 text-white disabled:bg-gray-300 disabled:cursor-not-allowed'
+                    : 'bg-stone-700 hover:bg-stone-800 text-white disabled:bg-stone-300 disabled:cursor-not-allowed'
                 }`}
               >
                 {downloadState.svg ? <Check size={18} /> : <Download size={18} />}
@@ -538,7 +538,7 @@ function QRCodeGenerator() {
                 className={`flex items-center justify-center gap-2 px-4 py-3 rounded-lg font-medium transition-all ${
                   copyState
                     ? 'bg-green-500 text-white'
-                    : 'border-2 border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 disabled:opacity-50'
+                    : 'border-2 border-stone-300 dark:border-stone-600 text-stone-700 dark:text-stone-300 hover:bg-stone-100 dark:hover:bg-stone-700 disabled:opacity-50'
                 }`}
               >
                 {copyState ? <Check size={18} /> : <Copy size={18} />}
@@ -550,7 +550,7 @@ function QRCodeGenerator() {
                 disabled={!isCustomUrlValid}
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
-                className="flex items-center justify-center gap-2 px-4 py-3 rounded-lg font-medium border-2 border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 disabled:opacity-50 transition-all"
+                className="flex items-center justify-center gap-2 px-4 py-3 rounded-lg font-medium border-2 border-stone-300 dark:border-stone-600 text-stone-700 dark:text-stone-300 hover:bg-stone-100 dark:hover:bg-stone-700 disabled:opacity-50 transition-all"
               >
                 <Printer size={18} />
                 Print
@@ -568,8 +568,8 @@ function QRCodeGenerator() {
               downloadState.zip
                 ? 'bg-green-500 text-white'
                 : isGeneratingZip
-                ? 'bg-gray-400 text-white cursor-wait'
-                : 'bg-gradient-to-r from-primary-500 to-purple-500 hover:from-primary-600 hover:to-purple-600 text-white shadow-lg'
+                ? 'bg-stone-400 text-white cursor-wait'
+                : 'bg-gradient-to-r from-orange-500 to-rose-500 hover:from-orange-600 hover:to-rose-600 text-white shadow-lg'
             }`}
           >
             {isGeneratingZip ? (

@@ -51,11 +51,11 @@ function Hero() {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Gradient Background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50 dark:from-gray-900 dark:via-purple-900/30 dark:to-blue-900/30" />
+      <div className="absolute inset-0 bg-gradient-to-br from-orange-50/50 via-amber-50/50 to-rose-50/50 dark:from-gray-900 dark:via-orange-900/10 dark:to-amber-900/10" />
 
       {/* Animated Gradient Mesh Overlay */}
       <div className="absolute inset-0 opacity-40 dark:opacity-30">
-        <div className="absolute inset-0 bg-gradient-to-r from-blue-500/20 via-purple-500/20 to-pink-500/20 animate-gradient bg-200%" />
+        <div className="absolute inset-0 bg-gradient-to-r from-orange-500/20 via-rose-500/20 to-amber-500/20 animate-gradient bg-200%" />
       </div>
 
       {/* Particle Background - Reduced for performance */}
@@ -64,15 +64,15 @@ function Hero() {
       {/* Floating Glass Orbs */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div
-          className="absolute top-1/4 left-1/4 w-72 h-72 bg-blue-400/20 rounded-full blur-3xl animate-float-glass"
+          className="absolute top-1/4 left-1/4 w-72 h-72 bg-orange-400/10 rounded-full blur-3xl animate-float-glass"
           style={{ willChange: 'transform' }}
         />
         <div
-          className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-purple-400/20 rounded-full blur-3xl animate-float-glass-delayed"
+          className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-amber-400/10 rounded-full blur-3xl animate-float-glass-delayed"
           style={{ willChange: 'transform' }}
         />
         <div
-          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-pink-400/10 rounded-full blur-3xl animate-float-glass"
+          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-rose-400/10 rounded-full blur-3xl animate-float-glass"
           style={{ willChange: 'transform' }}
         />
       </div>
@@ -102,14 +102,14 @@ function Hero() {
                 <span className="text-green-400">$</span>
                 <span className="text-gray-500 dark:text-gray-400">whoami</span>
               </div>
-              <div className="text-2xl md:text-3xl font-bold bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent">
+              <div className="text-2xl md:text-3xl font-bold bg-gradient-to-r from-orange-500 via-rose-400 to-amber-500 bg-clip-text text-transparent">
                 Sai Trivedi
               </div>
               <div className="flex items-center gap-2 mt-4">
                 <span className="text-green-400">$</span>
                 <span className="text-gray-500 dark:text-gray-400">echo $ROLE</span>
               </div>
-              <div className="text-lg md:text-xl text-purple-500 dark:text-purple-400">
+              <div className="text-lg md:text-xl text-amber-600 dark:text-amber-400">
                 <TypeWriter texts={roles} speed={80} deleteSpeed={40} pauseTime={2500} />
               </div>
             </div>
@@ -135,18 +135,26 @@ function Hero() {
           transition={{ duration: 0.6, delay: 0.7 }}
           className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"
         >
-          <motion.button
-            onClick={scrollToProjects}
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-            className="px-8 py-3 rounded-xl
-                       bg-gradient-to-r from-blue-500 to-purple-500
-                       text-white font-semibold
-                       shadow-glow-md hover:shadow-glow-lg
-                       transition-all duration-300"
-          >
-            View Projects
-          </motion.button>
+            <a
+              href="#projects"
+              onClick={(e) => {
+                e.preventDefault();
+                const element = document.getElementById('projects');
+                if (element) {
+                  if (window.lenis) {
+                    window.lenis.scrollTo(element, { offset: -80, duration: 1.2 });
+                  } else {
+                    element.scrollIntoView({ behavior: 'smooth' });
+                  }
+                }
+              }}
+              className="inline-flex items-center justify-center px-8 py-4 text-base font-medium text-white
+                       bg-gradient-to-r from-orange-500 to-amber-500 rounded-full
+                       shadow-warm-md hover:shadow-warm-lg hover:scale-105
+                       transition-all duration-300 ease-out z-10 relative"
+            >
+              View Projects
+            </a>
           <motion.a
             href="/resume.pdf"
             target="_blank"
@@ -185,7 +193,7 @@ function Hero() {
                          border border-white/30
                          shadow-glass hover:shadow-glass-hover
                          text-gray-700 dark:text-gray-300
-                         hover:text-blue-600 dark:hover:text-blue-400
+                         hover:text-blue-600 dark:hover:text-orange-400
                          hover:bg-white/30
                          transition-all duration-300"
               aria-label={social.name}
@@ -219,3 +227,4 @@ function Hero() {
 }
 
 export default Hero;
+

@@ -121,7 +121,7 @@ function InitialLoader({ onComplete }) {
                   animate={{ opacity: 1 }}
                   className={`mb-2 ${
                     line.includes('Sai Trivedi')
-                      ? 'text-blue-400 text-lg font-bold'
+                      ? 'text-orange-400 text-lg font-bold'
                       : line.includes('Full-Stack')
                       ? 'text-purple-400'
                       : line.includes('Welcome')
@@ -138,7 +138,7 @@ function InitialLoader({ onComplete }) {
                 <div
                   className={`mb-2 ${
                     terminalLines[currentLineIndex].text.includes('Sai Trivedi')
-                      ? 'text-blue-400 text-lg font-bold'
+                      ? 'text-orange-400 text-lg font-bold'
                       : terminalLines[currentLineIndex].text.includes('Full-Stack')
                       ? 'text-purple-400'
                       : terminalLines[currentLineIndex].text.includes('Welcome')
@@ -201,3 +201,4 @@ function InitialLoader({ onComplete }) {
 }
 
 export default InitialLoader;
+
